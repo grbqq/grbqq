@@ -1,6 +1,6 @@
 <div align="center">
 
-# Naim
+# Naim Taşlı 
 
 **Python ile güvenlik araçları geliştiriyorum.**
 Sunucu sertleştirme · log analizi · AI agent güvenliği

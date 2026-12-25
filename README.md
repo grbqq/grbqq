@@ -11,7 +11,7 @@ Sunucu sertleştirme · log analizi · AI agent güvenliği
 
 ---
 
-## Ne yapıyorum
+## Çalışma Alanım
 
 - 🛡️ **Blue team tooling** — tek komutla denetim, kanıta dayalı bulgular, A–F risk skoru
 - 🤖 **AI agent security** — prompt injection, sandbox, eval, veri sızıntısı tespiti
@@ -49,6 +49,6 @@ Sunucu sertleştirme · log analizi · AI agent güvenliği
 
 <div align="center">
 
-*Bir şey inşa ederken önce "nasıl kanıtlarım?" diye sorarım.*
+
 
 </div>
